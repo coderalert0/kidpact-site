@@ -1,0 +1,702 @@
+# Kidpact (full text)
+
+Kidpact is a co-parenting app for separated parents (iPhone and iPad, plus a web client for the other parent). Messages can't be edited or deleted and show delivered and read times for both parents; a shared custody calendar has schedule templates (alternating weeks, 2-2-3, 2-2-5-5, 3-4-4-3, every other weekend) and swap requests the other parent approves or declines on record; expenses carry receipts, split percentages and reimbursement status; PDF exports carry a verification code. One Kidpact Family subscription ($11.99 a month or $89.99 a year in the US, 14-day free trial) covers both parents; messages, the schedule and exports are free. Kidpact doesn't decide what a court accepts; it makes records a parent can share with a lawyer or mediator.
+
+
+---
+
+# AppClose alternative: Kidpact compared | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/appclose-alternative.html
+
+Home › Comparisons 
+
+## AppClose alternative: Kidpact compared 
+
+AppClose is one of the most used co-parenting apps in the US App Store (39,854 ratings, 4.74 stars, December 12, 2026). If a court order names AppClose, use it. If you're choosing, here is how Kidpact differs. 
+
+## Price: your account vs the family 
+
+AppClose costs $8.99 a month or $98.99 a year in the App Store. Its help center says a subscription "applies only to your account", and that a co-parent needs their own active subscription to answer calls and see messages ( AppClose help center ). AppClose also describes fee waivers for some parents. For two parents on the yearly plan, that is $197.98 a year. 
+
+Kidpact Family is $89.99 a year for both parents, and without it both parents still have free messages, the custody schedule and every export. 
+
+## What AppClose reviewers complain about 
+
+We read the 655 most recent and most helpful US App Store reviews of AppClose on December 12, 2026 (a sample of the public review feed). Among its 1 to 3 star reviews, the most frequent topics were: 
+
+ Topic (1–3★ reviews) Reviews 
+ Notifications late or missing 70 
+ Court-ordered and forced to pay 63 
+ Price 58 
+ Exports, printing or downloads hard or broken 56 
+ Setting up the schedule 41 
+ Confusing or clunky design 39 
+ Attachment, photo or size limits 37 
+ Crashes or freezes 33 
+ Expense and reimbursement problems 25 
+
+How Kidpact answers each: an in-app inbox and a notification test besides push; one plan for both parents and free messaging; free PDF exports of any date range and sections; schedule templates (alternating weeks, 2-2-3, 2-2-5-5, 3-4-4-3, every other weekend) with a preview; several photos per message or expense. 
+
+## Features side by side 
+
+ AppClose Kidpact 
+ Who pays Each parent's own account One plan covers both 
+ Messages can't be edited Yes Yes, hash-chained, checked by both apps 
+ Calls Yes Not offered 
+ Parenting-time calendar Yes Templates: alternating weeks, 2-2-3, 2-2-5-5, 3-4-4-3, every other weekend, custom 
+ Swap requests Yes Approved or declined on record; both calendars update 
+ Exports Certified records Free PDF exports with a verification code 
+ Other parent on Android Android app Any browser (passkey sign-in) 
+
+## Questions 
+
+## Does my co-parent need their own subscription? 
+
+On AppClose, the help center says a subscription covers only your account. On Kidpact, one Kidpact Family subscription covers both parents. 
+
+## Can I move my AppClose history to Kidpact? 
+
+Kidpact can't import another app's records. Export your AppClose records first and keep them; start Kidpact from the day you switch. 
+
+## Is Kidpact free? 
+
+Messages, the custody schedule, notifications and every PDF export are free for both parents. Kidpact Family ($11.99 a month or $89.99 a year) adds swaps, expenses, the info bank, a journal and professional links.
+
+---
+
+# How to keep co-parenting records a lawyer can use | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/co-parenting-records-for-a-lawyer.html
+
+Home › Guides 
+
+## How to keep co-parenting records a lawyer can use 
+
+Records help when a disagreement reaches a mediator, a lawyer or a court: who said what and when, which days the children were where, who paid for what. WomensLaw lists an electronic record for disputes among the main benefits of co-parenting apps, along with the deterrent effect of knowing a judge could read the messages ( WomensLaw ). Whether a record is admitted and how much weight it gets is for the court; ask your lawyer what they need. This is a routine that keeps records usable. 
+
+## 1. Keep communication in one channel 
+
+Texts, emails, voicemail and chat apps scatter the story. Agree (or ask the court) to use one channel for parenting communication, and move any conversation that starts elsewhere back to it ("Let's keep this in the app"). 
+
+## 2. Write as if a judge will read it 
+
+Short, factual, about the children. Dates, times and places; no sarcasm, insults or all-caps. If you're upset, wait before sending. A record you're comfortable having read aloud helps you; a heated one may not. 
+
+## 3. Record exchanges, swaps and missed time as they happen 
+
+Note pickups and drop-offs that were late or missed, and agree swaps in writing with a clear answer (approved or declined). A note written the same day is far more useful than a memory reconstructed months later. 
+
+## 4. Log expenses with receipts 
+
+For each child expense: what it was, the date, the amount, the agreed split, the receipt, and whether it was paid back. See how to split child expenses . 
+
+## 5. Keep a private journal for what isn't in messages 
+
+Phone calls, events at handovers, the children's comments: write them down the same day, with the date. Keep it separate from shared messages. 
+
+## 6. Export dated records your lawyer can check 
+
+Give your lawyer a dated export rather than screenshots. Screenshots are easy to crop and hard to check. Look for exports that include every message in a date range with sent, delivered and read times, and some way to show the file wasn't changed. 
+
+## 7. Give professionals read access instead of forwarding everything 
+
+If a mediator, guardian ad litem or lawyer needs ongoing access, a read-only link that can be revoked is cleaner than forwarding messages one by one. 
+
+## How Kidpact does this 
+
+Messages, swap requests, decisions, expenses and changes to the children's info can't be edited or deleted after they're sent. Each record carries a SHA-256 hash of its content and of the record before it, so a changed or missing record breaks every hash after it, and both the app and the web client check those hashes. A PDF export of any date range lists each record with its hash and has a verification code; the verification page shows the file's fingerprint so anyone can check a copy. Exports are free and private to the parent who makes them. Read-only professional links can be revoked by either parent, and both parents see every visit. 
+
+## Questions 
+
+## Are screenshots of text messages good enough? 
+
+They're better than nothing, but they're easy to crop or edit and hard to check. A complete, dated export from one channel is easier for a lawyer to work with. Ask your lawyer what format they prefer. 
+
+## Should I record what happens at handovers? 
+
+Write it down the same day, with the date and time, in factual language. Keep it in a private journal rather than in messages to the other parent. 
+
+## Does Kidpact make records admissible in court? 
+
+No app can promise that; courts decide what evidence they accept. Kidpact makes records that can't be changed after they're sent and exports anyone can check.
+
+---
+
+# Custody schedule templates: 2-2-3, 2-2-5-5, alternating weeks and more | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/custody-schedule-templates.html
+
+Home › Guides 
+
+## Custody schedule templates: 2-2-3, 2-2-5-5, alternating weeks and more 
+
+A custody (parenting time) schedule is usually a repeating pattern. Most 50/50 schedules repeat every two weeks, so two weeks of squares show the whole thing. In the diagrams, A is one parent and B is the other; each square is a day (and the night that follows). Courts and parents use many variations; Arizona's court help site, for example, publishes sample parenting plans by age, including a rotating 2-2-3 plan ( AZ Court Help, parenting plans ) and the state's guide for parents living apart ( Planning for Parenting Time ). Your order or agreement is what counts; these are the shapes behind the names. 
+
+## Alternating weeks (7-7) 
+
+One full week with each parent, switching on the same day each week (often Friday or Sunday). Simple, and the fewest handovers: one a week. Children spend seven days away from each parent. 
+
+## 2-2-3 
+
+Two days with one parent, two with the other, then three with the first; the next week flips. Each parent has the children at most three days in a row, and weekends alternate. Many handovers (three or more a week), which suits younger children who shouldn't go long without seeing a parent. 
+
+## 2-2-5-5 
+
+Each parent has the same two weekdays every week (for example Parent A Monday and Tuesday, Parent B Wednesday and Thursday), and the weekends alternate, which makes five-day stretches. Steady weekdays help with school routines and activities. 
+
+## 3-4-4-3 
+
+Three days with one parent and four with the other, then the reverse the next week. Each parent gets 7 of 14 nights, with fewer handovers than 2-2-3. 
+
+## Every other weekend 
+
+One parent has the children on weekdays; the other has alternate weekends (here Friday to Sunday). It isn't 50/50: Parent B has 3 of 14 nights. Plans often add a weekday dinner or overnight. 
+
+## Holidays, swaps and handover times 
+
+A base schedule rarely covers everything. Holiday schedules usually override it; swaps (trading days) happen for work trips and family events. Write down: 
+
+- the handover day and time (for example "Friday 6 pm or school pickup"), 
+- who has which holidays, alternating by year if needed, 
+- how a swap is asked for and answered, and how much notice it needs. 
+
+In Kidpact, a schedule is set once from a template (or your own pattern of A and B days), schedule changes need the other parent's approval once both have joined, and swap requests are approved or declined on record. Approved swaps change the calendar for both parents at once, and the calendar can feed Apple or Google Calendar. 
+
+## Questions 
+
+## What is a 2-2-3 custody schedule? 
+
+The children spend two days with one parent, two with the other, then three with the first; the next week flips, so weekends alternate and neither parent goes more than three days without the children. 
+
+## What is the difference between 2-2-3 and 2-2-5-5? 
+
+In 2-2-3 the weekdays change every week. In 2-2-5-5 each parent keeps the same two weekdays every week and the weekends alternate, so there are five-day stretches. 
+
+## Which 50/50 schedule has the fewest handovers? 
+
+Alternating weeks: one handover a week. 3-4-4-3 has two; 2-2-3 has three or more.
+
+---
+
+# What to look for in a co-parenting app (2026) | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/how-to-choose-a-co-parenting-app.html
+
+Home › Guides 
+
+## What to look for in a co-parenting app (2026) 
+
+A judge, mediator or lawyer may tell you to "use a co-parenting app". Some orders name one; many leave the choice to you. This guide lists what to compare, using the apps' own price pages and support articles (checked December 2026) and guidance written for courts. 
+
+## 1. Who pays, and for what 
+
+Most co-parenting apps charge each parent . OurFamilyWizard's plans are priced per parent: Essentials is $149.99 a year and Max $299.88 a year ( OurFamilyWizard pricing ). AppClose's help center says a subscription "applies only to your account" and that a co-parent needs their own to answer calls and see messages ( AppClose support ). TalkingParents prints certified records for a flat fee plus $0.20 a page, depending on the plan ( TalkingParents unalterable records ). 
+
+Questions to ask: 
+
+- Does one subscription cover both parents, or does each pay? 
+- Are records and exports included, or sold per report or per page? 
+- Are calls, storage or a tone checker sold as add-ons? 
+- If the subscription ends, can you still read and export what was recorded? 
+
+## 2. Records you can rely on 
+
+The point of an app is a record both parents trust. Look for: 
+
+- Messages that can't be edited or deleted after they're sent. 
+- Times for sent, delivered and read, shown the same way for both parents. 
+- An export of any date range, including the calendar, swap requests and expenses with receipts. 
+- A way for someone else to check an export wasn't changed (a verification code or fingerprint). 
+- Read-only access you can give a lawyer, mediator or guardian ad litem, and revoke. 
+
+No app decides what a court accepts. Courts and professionals do. 
+
+## 3. Notifications that arrive 
+
+Missed notifications are one of the most common complaints about the big apps in App Store reviews. Check that the app has an inbox inside the app (so nothing depends on a push arriving), shows whether notifications are on, and lets you send yourself a test. 
+
+## 4. The other parent's phone 
+
+If your co-parent uses Android and the app is iPhone-only, or the app's web version is a second-class copy, the record will have gaps. Ask whether the other parent can join from a browser and see the same history you see. 
+
+## 5. Safety 
+
+The National Network to End Domestic Violence's Safety Net project wrote guidance for judges choosing these apps ( Safety Net: co-parenting and visitation apps ). Its points include: avoid apps that require location to be always on; prefer stronger sign-in than a password alone; photos can carry location and device data; a web option helps people who can't safely use their own phone; and check whether you can delete your data after a case ends. WomensLaw notes these apps can also ask you to reveal more personal information than you're comfortable with ( WomensLaw: co-parenting apps ). 
+
+## 6. Custody schedule templates 
+
+See custody schedule templates with diagrams for the full patterns. 
+
+A shared calendar should know common patterns, so you set the schedule once: 
+
+- Alternating weeks: one week with each parent. 
+- 2-2-3: two days, two days, three days, flipping each week, so each parent has alternate weekends. 
+- 2-2-5-5: each parent has the same two weekdays every week, plus alternate five-day stretches. 
+- 3-4-4-3: three days and four days, swapping the next week. 
+- Every other weekend: one parent has weekdays; the other has alternate weekends. 
+
+Swaps (trading days) should be a request the other parent approves or declines, with both answers on the record, and approved swaps should change the calendar for both of you at once. 
+
+## 7. Expenses 
+
+Look for split percentages, receipts (more than one per expense), reimbursement requests, and a clear status: paid, confirmed or disputed. Some apps also move money; that can add fees and bank links. A record that the other parent marks as paid and you confirm is often enough. 
+
+## Where Kidpact fits 
+
+Kidpact was built from these complaints: one Kidpact Family subscription covers both parents, exports are free and unlimited, the co-parent can use any browser, and messages, schedules and exports stay free even without the plan. See what's included and pricing . For app-by-app comparisons, see OurFamilyWizard , AppClose and TalkingParents .
+
+---
+
+# How to split child expenses with a co-parent | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/how-to-split-child-expenses.html
+
+Home › Guides 
+
+## How to split child expenses with a co-parent 
+
+Child support orders often leave some costs to be shared on top of support: childcare, uninsured medical costs, school and activities. California's Family Code is one example: childcare for work and uninsured health care costs are added to support ( Cal. Fam. Code § 4062 ) and are split one-half to each parent unless a parent asks for, and the court finds appropriate, a split in proportion to the parents' net disposable incomes ( § 4061 ). Your order or agreement decides; these steps keep the money side calm and documented. 
+
+## 1. Agree the split and what it covers 
+
+Write down the percentage (50/50, or a different split) and which kinds of expenses it covers: medical and dental beyond insurance, childcare, school fees, activities, clothing. Note anything that needs agreement before it's spent. 
+
+## 2. Log each expense when it happens 
+
+Date, what it was, which child, the amount, who paid, and the other parent's share. One shared log avoids "I never saw that receipt". 
+
+## 3. Keep every receipt with its expense 
+
+Attach the receipt (or several: an invoice and a payment confirmation) to the expense itself, not in a separate folder. 
+
+## 4. Ask for reimbursement in writing 
+
+Ask for the other parent's share in the same place the expense is logged, so the request, the amount and the date are together. 
+
+## 5. Mark payment and confirm it 
+
+When the share is paid (cash, Zelle, check), the paying parent marks it paid and how; the other parent confirms receipt. If something's wrong, mark it disputed with a short, factual note instead of deleting it. 
+
+## 6. Check the running balance 
+
+A running balance of what's owed (open and disputed shares) prevents surprises and gives a clear figure for mediation. 
+
+## How Kidpact does this 
+
+Kidpact Family logs expenses with several receipt photos each, a split percentage and an optional reimbursement request. The other parent marks their share paid; you confirm it; either of you can dispute it with a note, and an expense is withdrawn rather than deleted. The balance updates on both phones, and the whole history exports to PDF with the receipts. Kidpact never moves money, so there are no fees or bank links. 
+
+## Questions 
+
+## Should child expenses be split 50/50? 
+
+Many agreements use 50/50; some split in proportion to income. In California, work-related childcare and uninsured health costs are split one-half each unless a parent asks for, and the court finds appropriate, an income-based split (Family Code § 4061). Follow your order or agreement. 
+
+## What if my co-parent says they paid but I didn't get it? 
+
+Mark the payment disputed with a factual note ("Not received as of March 3"). Keep the record rather than deleting it. 
+
+## Does Kidpact send or collect money? 
+
+No. Kidpact records expenses, receipts and payments; the money moves however you already pay each other.
+
+---
+
+# OurFamilyWizard alternative: Kidpact compared | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/ourfamilywizard-alternative.html
+
+Home › Comparisons 
+
+## OurFamilyWizard alternative: Kidpact compared 
+
+OurFamilyWizard is the largest co-parenting app in the US App Store (58,987 ratings, 4.6 stars, December 12, 2026) and is widely used by courts and family-law professionals. If a court order names OurFamilyWizard, use it. If you're choosing, here is how Kidpact differs, using OurFamilyWizard's own pricing page and what its App Store reviewers report. 
+
+## Price: per parent vs per family 
+
+OurFamilyWizard is priced per parent: Essentials $149.99 a year, Premium about $216 to $219 a year, Max $299.88 to $299.99 a year, with a limited number of call minutes on Essentials ( OurFamilyWizard pricing ). Its App Store purchase list also includes a Tonemeter add-on ($9.99) and a 3 GB storage upgrade ($22.99). Two parents on Essentials pay $299.98 a year. 
+
+Kidpact Family is $89.99 a year (or $11.99 a month) for both parents, and messages, the custody schedule and every export are free without it. Kidpact sells no add-ons and has no storage tiers. 
+
+## What OurFamilyWizard reviewers complain about 
+
+We read the 706 most recent and most helpful US App Store reviews of OurFamilyWizard on December 12, 2026 (the public review feed; this is a sample, not all 58,987 ratings). Among its 1 to 3 star reviews, the most frequent topics were: 
+
+ Topic (1–3★ reviews) Reviews 
+ Price 122 
+ Notifications late or missing 87 
+ Confusing or clunky design 79 
+ Court-ordered and forced to pay 62 
+ Crashes or freezes 57 
+ Expense and reimbursement problems 48 
+ Attachment, photo or size limits 46 
+ Sign-in and password problems 44 
+ Hard to find or search old messages 43 
+
+How Kidpact answers each: one plan for both parents; an in-app inbox and a notification test besides push; five plain tabs; free messaging and exports; several receipt photos per expense and no storage cap; no passwords (Sign in with Apple, passkeys on the web); search across the whole conversation. 
+
+## Features side by side 
+
+ OurFamilyWizard Kidpact 
+ Who pays Each parent One plan covers both 
+ Messages can't be edited Yes Yes, hash-chained, checked by both apps 
+ Read times Shows when items were viewed Delivered and read times for both parents 
+ Calls Included minutes, more on higher plans Not offered 
+ Tone check Tonemeter add-on Free, on the iPhone, advisory 
+ Expenses Yes, with optional payments through the app Yes, records only (no money moves) 
+ Exports Reports Free PDF exports with a verification code 
+ Other parent on Android Android app Any browser (passkey sign-in) 
+
+## Questions 
+
+## Is Kidpact cheaper than OurFamilyWizard? 
+
+For a family, yes: OurFamilyWizard's Essentials plan is $149.99 a year per parent ($299.98 for two), and Kidpact Family is $89.99 a year for both parents. 
+
+## Can I switch if my court order names OurFamilyWizard? 
+
+Follow your order. If it says "OurFamilyWizard or a similar app", ask your lawyer before switching. 
+
+## Does Kidpact have calls? 
+
+No. Kidpact keeps a written record; it doesn't offer calls or call recording.
+
+---
+
+# TalkingParents alternative: Kidpact compared | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/talkingparents-alternative.html
+
+Home › Comparisons 
+
+## TalkingParents alternative: Kidpact compared 
+
+TalkingParents is a large co-parenting app in the US App Store (28,764 ratings, 4.38 stars, December 12, 2026), known for unalterable records and accountable calling. If a court order names TalkingParents, use it. If you're choosing, here is how Kidpact differs. 
+
+## Price and records 
+
+TalkingParents' App Store plans are Essentials $9, Enhanced $19 and Ultimate $39 a month, with calling minutes sold separately (40 minutes $25, 100 minutes $46). Printed certified records cost a flat fee by plan ($70, $60 or $30) plus $0.20 a page, according to TalkingParents' support pages; PDF records are also offered ( TalkingParents unalterable records ). 
+
+Kidpact's PDF exports are free and unlimited for both parents, with or without a subscription. Kidpact Family ($11.99 a month or $89.99 a year) covers both parents. 
+
+## What TalkingParents reviewers complain about 
+
+We read the 556 most recent and most helpful US App Store reviews of TalkingParents on December 12, 2026 (a sample of the public review feed). Among its 1 to 3 star reviews, the most frequent topics were: 
+
+ Topic (1–3★ reviews) Reviews 
+ Price 130 
+ Crashes or freezes 49 
+ Notifications late or missing 47 
+ Exports, printing or downloads hard or broken 47 
+ Court-ordered and forced to pay 47 
+ Sign-in and password problems 36 
+ Slow or loading 33 
+ Attachment, photo or size limits 30 
+ Broke after an update 23 
+
+How Kidpact answers each: one plan for both parents and free messaging; free exports; an in-app inbox and a notification test; no passwords (Sign in with Apple, passkeys on the web); a native app that opens offline from its own copy of the records. 
+
+## Features side by side 
+
+ TalkingParents Kidpact 
+ Who pays Each parent chooses a plan One plan covers both 
+ Records can't be changed Yes ("unalterable records") Yes, hash-chained, checked by both apps, verification code on every export 
+ Record cost PDF records; printed records by fee and page Free PDF exports 
+ Calls Accountable calling, minutes sold separately Not offered 
+ Shared calendar Yes Templates, and swap requests approved or declined on record 
+ Expense tracking Payments features Several receipts per expense and reimbursement status; no money moves 
+
+## Questions 
+
+## Are Kidpact's records "unalterable"? 
+
+Kidpact records can't be edited or deleted after they're sent, and each record's hash covers the one before it, so a change would show. Courts decide what they accept. 
+
+## Does Kidpact charge for records? 
+
+No. PDF exports are free and unlimited, for both parents. 
+
+## Does Kidpact offer calls? 
+
+No. Kidpact keeps a written record and doesn't offer calls.
+
+---
+
+# Co-Parenting App: Kidpact | One plan covers both parents
+URL: https://coderalert0.github.io/kidpact-site/
+
+## The co-parenting app where one plan covers both parents 
+
+Kidpact is a co-parenting app for separated parents: messages that can't be edited or deleted, a shared custody calendar with swap requests, child expenses with receipts, the children's information, and PDF records you can give your lawyer or mediator. Your co-parent joins free from any phone or browser, Android included. 
+
+ Coming soon to the App Store. Kidpact is in development; prices below are the planned US prices. 
+
+## What co-parents get 
+
+- Messages on the record. Nothing can be edited or deleted after it's sent. Each message shows when it was sent, when the other parent's device received it and when they read it, the same way for both of you. 
+
+- A custody calendar that knows common schedules. Alternating weeks, 2-2-3, 2-2-5-5, 3-4-4-3, every other weekend, or your own pattern (see custody schedule templates ). Swap requests are approved or declined on record, and approved days change on both calendars at once. 
+
+- Child expenses, split. Amount, receipts (several per expense), split percentage and a reimbursement request; the other parent marks their share paid and you confirm it. Kidpact never moves money. See how to split child expenses . 
+
+- Records you can hand over. Export any date range as a PDF: messages with delivered and read times, the calendar and requests, expenses with receipt photos. Every record is printed with its hash, and each PDF has a verification code anyone can check. Exports are free and unlimited. See keeping records a lawyer can use . 
+
+- Notifications you can check. Push notifications on iPhone and in the browser, an inbox in the app so nothing depends on a notification arriving, and a test button that shows whether they reach you. Quiet hours hold them overnight. 
+
+- The other parent's way in. An invite link opens Kidpact in any browser; your co-parent signs in with a passkey (fingerprint, face or PIN), no password. They see the same history you see. 
+
+- Privacy and safety. No location, ever. No ads, tracking or third-party SDKs. Photos are re-saved without location before they're sent. An optional tone check on your iPhone points out words that may read as hostile; you can always send. 
+
+## Pricing 
+
+Messages, the custody schedule, notifications and every PDF export are free for both parents . Kidpact Family adds swap requests, events, expenses with receipts, the children's info bank, a private journal, photos in messages, read-only links for a lawyer or mediator, and a calendar feed: $11.99 a month or $89.99 a year in the US, with 14 days free for new subscribers. One subscription covers both parents. Compare prices . 
+
+## Questions 
+
+## Does my co-parent have to pay? 
+
+No. One Kidpact Family subscription, bought by either parent in the iPhone app, covers both parents. Without it, both parents still have free messages, the schedule and exports. 
+
+## My co-parent has an Android phone. Can they use Kidpact? 
+
+Yes. They open the invite link in any browser, create a passkey and save their recovery codes. They can add Kidpact to their home screen and turn on notifications. 
+
+## Can a message be edited or deleted? 
+
+No. That's what makes the record trustworthy for both parents. You can send a correction as a reply. 
+
+## Are Kidpact records accepted in court? 
+
+Kidpact doesn't decide that; courts and lawyers do. Kidpact records can't be changed after they're sent, each export can be checked against its verification page, and you can share exports or a read-only link with your lawyer or mediator. 
+
+## What happens if the subscription ends? 
+
+Messages, the schedule and exports keep working, and everything recorded stays readable and exportable. 
+
+## Does Kidpact track my location? 
+
+No. Kidpact has no location permission and removes location from photos before they're uploaded.
+
+---
+
+# Kidpact pricing: one co-parenting plan for both parents
+URL: https://coderalert0.github.io/kidpact-site/pricing.html
+
+Home 
+
+## Kidpact pricing: one plan for both parents 
+
+ Coming soon to the App Store. Kidpact is in development; prices below are the planned US prices. 
+
+ Plan US price Who it covers 
+
+ Free $0 Both parents: messages with delivered and read times, the custody schedule, notifications, search, every PDF export 
+
+ Kidpact Family, monthly $11.99 a month Both parents, on the iPhone app and the web, plus read-only links for a lawyer or mediator 
+
+ Kidpact Family, yearly $89.99 a year The same, for a year 
+
+New subscribers get 14 days free. Subscriptions are bought in the iPhone or iPad app through the App Store; the co-parent on the web never sees a price. Kidpact sells no add-ons: no calling minutes, no storage tiers, no per-page records. 
+
+## What other co-parenting apps charge 
+
+Most charge each parent. Published prices checked on December 12, 2026: 
+
+ App Price A family of two parents pays a year 
+
+ OurFamilyWizard Essentials $149.99, Premium $219, Max $299.99 a year, per parent ( pricing page ) $299.98 to $599.98 
+
+ AppClose $8.99 a month or $98.99 a year; the subscription "applies only to your account" ( help center ) $197.98 (yearly, both parents) 
+
+ TalkingParents Essentials $9, Enhanced $19, Ultimate $39 a month in the App Store; printed records extra ( records ) $216 to $936 if both parents subscribe 
+
+ Kidpact $11.99 a month or $89.99 a year $89.99 (one plan covers both) 
+
+App Store prices are from each app's US in-app purchase list. Some apps offer fee waivers or court programs; check with the app if a court order names it. 
+
+## Questions 
+
+## How much does a co-parenting app cost? 
+
+The leading apps charge each parent, so a family usually pays about $200 to $600 a year. Kidpact Family is $89.99 a year in the US for both parents, and its messages, schedule and exports are free. 
+
+## Can the co-parent subscribe instead? 
+
+Yes. Either parent can subscribe in the iPhone app. If the family is already covered, Kidpact says so instead of showing the plans. 
+
+## How do I cancel? 
+
+In Kidpact, Settings › Kidpact Family › Manage subscription, or in iPhone Settings › your name › Subscriptions. Cancel at least 24 hours before the renewal date. 
+
+## Will the price go up? 
+
+Not for you: subscribers keep their price for as long as they stay subscribed to the same plan.
+
+---
+
+# Co-parenting guides: schedules, records, expenses | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/guides.html
+
+Home 
+
+## Co-parenting guides 
+- How to keep co-parenting records a lawyer can use A practical routine for co-parenting records: keep communication in one place, write facts, log exchanges and expenses as they happen, and export dated records you can check, so your lawyer or mediator can use them. 
+- Custody schedule templates: 2-2-3, 2-2-5-5, alternating weeks and more Diagrams of the common 50/50 custody schedules (alternating weeks, 2-2-3, 2-2-5-5, 3-4-4-3) and every other weekend, with how each one rotates and who has which weekend. 
+- What to look for in a co-parenting app (2026) What to compare before you pick a co-parenting app: who pays, records and exports, notifications, the other parent's phone, safety, and custody schedule templates. With prices and sources. 
+- How to split child expenses with a co-parent How separated parents split child expenses: agree a percentage, decide what counts, keep receipts, ask for reimbursement in writing and confirm payment, plus how California's family code divides childcare and health costs. 
+Comparing apps? See co-parenting app comparisons .
+
+---
+
+# Co-parenting app comparisons and alternatives | Kidpact
+URL: https://coderalert0.github.io/kidpact-site/compare.html
+
+Home 
+
+## Co-parenting app comparisons 
+Each comparison uses the other app's own price page or help center and what its App Store reviewers report. If a court order names an app, follow the order. 
+- AppClose alternative: Kidpact compared AppClose vs Kidpact: AppClose's $98.99 a year applies to each parent's own account; Kidpact's $89.99 a year covers both parents. Records, notifications, schedules, and what AppClose reviewers report. 
+- OurFamilyWizard alternative: Kidpact compared OurFamilyWizard vs Kidpact: per-parent pricing ($149.99 to $299.99 a year each) vs one plan for both parents, records and exports, notifications, and what OurFamilyWizard reviewers complain about most. 
+- TalkingParents alternative: Kidpact compared TalkingParents vs Kidpact: TalkingParents' paid plans ($9 to $39 a month) and printed records ($30 to $70 plus $0.20 a page) vs Kidpact's one plan for both parents and free PDF exports.
+
+---
+
+# Kidpact support: help, safety and contact
+URL: https://coderalert0.github.io/kidpact-site/support.html
+
+Home 
+
+## Support 
+
+Email laddothis@gmail.com . A person reads every message. In the app, Settings › Email support fills in your app version, device and plan. 
+
+## Questions 
+
+## My co-parent has an Android phone 
+
+Send them the invite link from Kidpact (Calendar or More › Invite your co-parent). It opens Kidpact in their browser; they create a passkey with their phone's fingerprint, face or PIN, and save their recovery codes. They can install it from the browser menu ("Add to Home screen") and turn on notifications in Settings. 
+
+## I'm not getting notifications 
+
+Open Settings › Notifications in Kidpact and tap "Send a test notification". It shows whether this device is registered and what happened to the last notification. Everything also appears in Kidpact's inbox. 
+
+## I lost my phone (web co-parent) 
+
+Use one of your recovery codes at the Kidpact web sign-in, then add a passkey on your new phone in Settings. 
+
+## How do I give my lawyer or mediator the records? 
+
+More › Records and exports › Create PDF, then Share. Or create a read-only professional link in More › Professional access (Kidpact Family). 
+
+## How do I cancel? 
+
+In Kidpact, Settings › Kidpact Family › Manage subscription, or in your iPhone's Settings › your name › Subscriptions. 
+
+## Safety 
+
+If you're in danger, call 911. National Domestic Violence Hotline: 1-800-799-7233, thehotline.org . Kidpact never asks for or shares your location.
+
+---
+
+# Kidpact Privacy Policy
+URL: https://coderalert0.github.io/kidpact-site/privacy.html
+
+Home 
+
+## Privacy Policy 
+
+ Effective December 12, 2026. 
+
+Kidpact helps two parents communicate and keep records. This policy says what Kidpact stores, where, who can see it, and how to delete it. 
+
+## What we store 
+
+- Your account: the name you give, and either your Sign in with Apple user identifier (iPhone) or your passkey's public key and hashed recovery codes (web). We don't ask for or store your email address, phone number, home address or location. 
+
+- Family records: messages, delivered and read times, the custody schedule and requests, events, expenses and receipt photos, the children's information, and professional access. These are shared between the two parents of a family. 
+
+- Your private journal: visible only to you. 
+
+- Devices: push notification tokens for your iPhone or browser, so we can notify you. 
+
+- Your plan: the App Store transaction (product, dates) that shows your family has Kidpact Family. Apple handles payment; we never see card details. 
+
+## What we don't do 
+
+No ads, no analytics or tracking, no third-party SDKs, no selling or sharing of data. Kidpact never collects location. Photos are re-saved on your device without location or other metadata before they're uploaded. 
+
+## Who can see what 
+
+- Both parents see family records. Each parent sees when the other's device received a message and when they read it. 
+
+- A professional you give a read-only link (for example a mediator) sees family records until the link expires or either parent revokes it. Both parents are told, and every visit is recorded. 
+
+- Exports you make are private to you. Anyone with an export's verification code can see that the export exists, its date range and its fingerprint, not its contents. 
+
+## Where it's stored 
+
+On Kidpact's server (in a data center rented from Hetzner) behind encrypted HTTPS, and on your devices. Nightly backups are pulled to the developer's computer into a folder only the developer can read. 
+
+## Deleting 
+
+Settings › Delete account (app or web) erases your private journal, sign-in, passkeys, recovery codes and devices at once. Shared family records stay for your co-parent, because they're their records too. When both parents have deleted their accounts, the family's records and photos are erased after 30 days. Backups roll off within 30 days. 
+
+## Children 
+
+Kidpact is for parents. Children don't use it; parents may store information about their children in the info bank. 
+
+## Contact 
+
+ laddothis@gmail.com . We'll update this page if anything changes; the date above shows the current version.
+
+---
+
+# Kidpact Terms of Service
+URL: https://coderalert0.github.io/kidpact-site/terms.html
+
+Home 
+
+## Terms of Service 
+
+ Effective December 12, 2026. 
+
+These terms cover your use of Kidpact (the iPhone and iPad app and the web client) and the Kidpact Family subscription. Apple's Licensed Application End User License Agreement (the standard EULA) governs your license to the app; these terms add to it. If they conflict, Apple's agreement wins for the license and these terms win for the subjects below. 
+
+## What's free 
+
+Messages, delivered and read times, the custody schedule, the inbox and notifications, search, the tone check, app lock, and every PDF export are free for both parents. Records are never locked behind a purchase: with or without Kidpact Family, you can read and export everything recorded. 
+
+## Kidpact Family subscriptions 
+
+- Plans: Kidpact Family Monthly, an auto-renewing subscription billed each month ($11.99 in the US), and Kidpact Family Yearly, billed each year ($89.99 in the US). Prices in other countries are shown in the App Store before you buy. 
+
+- One plan per family: a subscription bought by either parent covers both parents of that family, on the app and the web, for as long as it's active. 
+
+- Free trial: new subscribers may start with a 14-day free trial (one per Apple Account). If you don't cancel at least 24 hours before it ends, the price is charged when it ends. The app reminds you 2 days before. 
+
+- Payment and renewal: payment is charged to your Apple Account at confirmation or when a trial ends; subscriptions renew for the same length and price unless cancelled at least 24 hours before the period ends. 
+
+- Managing and cancelling: in Kidpact, Settings › Kidpact Family › Manage subscription, or in iPhone Settings › your name › Subscriptions. Cancelling stops the next renewal. 
+
+- Refunds: purchases are handled by Apple and refunds are Apple's decision. Request one at reportaproblem.apple.com or from Settings in the app. 
+
+## Our price promise 
+
+If you subscribe, we won't raise your price for as long as you stay subscribed to the same plan. 
+
+## Records 
+
+Messages and other records can't be edited or deleted after they're sent, by you, your co-parent or us. Kidpact records and exports are provided so you can share them with a lawyer, mediator or court; whether and how they're used as evidence is for courts and professionals to decide. Kidpact is not a law firm and nothing in it is legal advice. 
+
+## Acceptable use 
+
+Don't use Kidpact to threaten, harass or stalk anyone, or to impersonate someone. We may suspend accounts that do. A professional link is for the professional it was made for. 
+
+## Availability 
+
+We work to keep Kidpact running and your records safe, with backups, but can't promise it will always be available or error-free. Export the records you need regularly. 
+
+## Limitation of liability 
+
+To the fullest extent the law allows, Kidpact and its developer are not liable for indirect, incidental or consequential damages arising from the use of, reliance on, or inability to use Kidpact. Where liability can't be excluded, it is limited to the amount you paid for Kidpact in the twelve months before the claim. Nothing here takes away rights you have under consumer law. 
+
+## Trademarks 
+
+OurFamilyWizard, AppClose and TalkingParents are trademarks of their owners; Kidpact isn't affiliated with them or with any court. Apple, iPhone and App Store are trademarks of Apple Inc. 
+
+## Changes and contact 
+
+We may update these terms; the date above shows the latest version. Questions: laddothis@gmail.com .

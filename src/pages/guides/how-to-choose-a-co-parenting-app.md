@@ -1,5 +1,9 @@
-# How to choose a co-parenting app (2026)
+title: What to look for in a co-parenting app (2026)
 description: What to compare before you pick a co-parenting app: who pays, records and exports, notifications, the other parent's phone, safety, and custody schedule templates. With prices and sources.
+type: Article
+crumb: guide
+---
+# What to look for in a co-parenting app (2026)
 
 A judge, mediator or lawyer may tell you to "use a co-parenting app". Some orders name one; many leave the choice to you. This guide lists what to compare, using the apps' own price pages and support articles (checked December 2026) and guidance written for courts.
 
@@ -40,6 +44,8 @@ The National Network to End Domestic Violence's Safety Net project wrote guidanc
 
 ## 6. Custody schedule templates
 
+See [custody schedule templates with diagrams](custody-schedule-templates.html) for the full patterns.
+
 A shared calendar should know common patterns, so you set the schedule once:
 
 - **Alternating weeks:** one week with each parent.
@@ -56,4 +62,4 @@ Look for split percentages, receipts (more than one per expense), reimbursement 
 
 ## Where Kidpact fits
 
-Kidpact was built from these complaints: one Kidpact Family subscription covers both parents, exports are free and unlimited, the co-parent can use any browser, and messages, schedules and exports stay free even without the plan. See [what's included](index.html).
+Kidpact was built from these complaints: one Kidpact Family subscription covers both parents, exports are free and unlimited, the co-parent can use any browser, and messages, schedules and exports stay free even without the plan. See [what's included](index.html) and [pricing](pricing.html). For app-by-app comparisons, see [OurFamilyWizard](ourfamilywizard-alternative.html), [AppClose](appclose-alternative.html) and [TalkingParents](talkingparents-alternative.html).
