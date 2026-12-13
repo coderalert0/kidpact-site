@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://coderalert0.github.io/kidpact-site/"
 bad = []
-pages = sorted(ROOT.glob("*.html"))
+pages = sorted(p for p in ROOT.glob("*.html") if not p.name.startswith("google"))
 titles, descs = {}, {}
 for p in pages:
     t = p.read_text()
